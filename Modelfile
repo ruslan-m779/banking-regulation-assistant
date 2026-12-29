@@ -1,0 +1,4 @@
+# Settings for the language model. Used by: ollama create regulation-assistant -f Modelfile
+FROM hf.co/Qwen/Qwen3-4B-GGUF:Q4_K_M
+# The original setting of 1.5 punishes repeated words, which makes exact quotes harder.
+PARAMETER presence_penalty 0

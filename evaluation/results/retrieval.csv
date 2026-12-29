@@ -1,0 +1,100 @@
+id,question,method,rank
+q01,Which confidence level does expected shortfall use for market risk capital?,bm25,1.0
+q01,Which confidence level does expected shortfall use for market risk capital?,dense,1.0
+q01,Which confidence level does expected shortfall use for market risk capital?,hybrid,1.0
+q02,What is the base liquidity horizon from which expected shortfall is scaled?,bm25,1.0
+q02,What is the base liquidity horizon from which expected shortfall is scaled?,dense,1.0
+q02,What is the base liquidity horizon from which expected shortfall is scaled?,hybrid,1.0
+q03,How many backtesting exceptions can a trading desk have in a year before it loses the internal model?,bm25,1.0
+q03,How many backtesting exceptions can a trading desk have in a year before it loses the internal model?,dense,1.0
+q03,How many backtesting exceptions can a trading desk have in a year before it loses the internal model?,hybrid,1.0
+q04,What confidence level and time horizon apply to the default risk capital model?,bm25,1.0
+q04,What confidence level and time horizon apply to the default risk capital model?,dense,2.0
+q04,What confidence level and time horizon apply to the default risk capital model?,hybrid,1.0
+q05,What liquidity horizon is assigned to large cap equity prices?,bm25,4.0
+q05,What liquidity horizon is assigned to large cap equity prices?,dense,
+q05,What liquidity horizon is assigned to large cap equity prices?,hybrid,3.0
+q06,Which two statistical tests are used for profit and loss attribution?,bm25,
+q06,Which two statistical tests are used for profit and loss attribution?,dense,
+q06,Which two statistical tests are used for profit and loss attribution?,hybrid,
+q07,How much of the full expected shortfall model must the reduced set of risk factors explain?,bm25,1.0
+q07,How much of the full expected shortfall model must the reduced set of risk factors explain?,dense,1.0
+q07,How much of the full expected shortfall model must the reduced set of risk factors explain?,hybrid,1.0
+q08,How many real price observations make a risk factor modellable?,bm25,5.0
+q08,How many real price observations make a risk factor modellable?,dense,2.0
+q08,How many real price observations make a risk factor modellable?,hybrid,2.0
+q09,What is the capital multiplier for the internal models approach?,bm25,5.0
+q09,What is the capital multiplier for the internal models approach?,dense,
+q09,What is the capital multiplier for the internal models approach?,hybrid,
+q10,When does a trading desk land in the red zone of the PLA test?,bm25,1.0
+q10,When does a trading desk land in the red zone of the PLA test?,dense,1.0
+q10,When does a trading desk land in the red zone of the PLA test?,hybrid,1.0
+q11,How often must the standardised approach be reported to the supervisor?,bm25,1.0
+q11,How often must the standardised approach be reported to the supervisor?,dense,
+q11,How often must the standardised approach be reported to the supervisor?,hybrid,1.0
+q12,How long a stress must a bank's liquid assets cover?,bm25,1.0
+q12,How long a stress must a bank's liquid assets cover?,dense,1.0
+q12,How long a stress must a bank's liquid assets cover?,hybrid,1.0
+q13,What share of the liquidity buffer may consist of Level 2 assets?,bm25,
+q13,What share of the liquidity buffer may consist of Level 2 assets?,dense,1.0
+q13,What share of the liquidity buffer may consist of Level 2 assets?,hybrid,6.0
+q14,What is the limit on Level 2B assets in the stock of HQLA?,bm25,2.0
+q14,What is the limit on Level 2B assets in the stock of HQLA?,dense,5.0
+q14,What is the limit on Level 2B assets in the stock of HQLA?,hybrid,2.0
+q15,What is the cap on cash inflows that can offset outflows?,bm25,1.0
+q15,What is the cap on cash inflows that can offset outflows?,dense,1.0
+q15,What is the cap on cash inflows that can offset outflows?,hybrid,1.0
+q16,What haircut applies to Level 2A assets?,bm25,6.0
+q16,What haircut applies to Level 2A assets?,dense,5.0
+q16,What haircut applies to Level 2A assets?,hybrid,3.0
+q17,What haircut do common equity shares receive when they count as liquid assets?,bm25,1.0
+q17,What haircut do common equity shares receive when they count as liquid assets?,dense,1.0
+q17,What haircut do common equity shares receive when they count as liquid assets?,hybrid,1.0
+q18,What was the minimum LCR when the standard was first introduced?,bm25,2.0
+q18,What was the minimum LCR when the standard was first introduced?,dense,1.0
+q18,What was the minimum LCR when the standard was first introduced?,hybrid,1.0
+q19,Can a bank let its LCR drop under 100% in a crisis?,bm25,4.0
+q19,Can a bank let its LCR drop under 100% in a crisis?,dense,
+q19,Can a bank let its LCR drop under 100% in a crisis?,hybrid,3.0
+q20,What drawdown should be assumed on committed facilities granted to other supervised banks?,bm25,1.0
+q20,What drawdown should be assumed on committed facilities granted to other supervised banks?,dense,1.0
+q20,What drawdown should be assumed on committed facilities granted to other supervised banks?,hybrid,1.0
+q21,How often is the LCR reported to supervisors?,bm25,3.0
+q21,How often is the LCR reported to supervisors?,dense,2.0
+q21,How often is the LCR reported to supervisors?,hybrid,1.0
+q22,What does unencumbered mean?,bm25,
+q22,What does unencumbered mean?,dense,1.0
+q22,What does unencumbered mean?,hybrid,2.0
+q23,How quickly must a Swiss bank tell FINMA about a cyber attack?,bm25,1.0
+q23,How quickly must a Swiss bank tell FINMA about a cyber attack?,dense,1.0
+q23,How quickly must a Swiss bank tell FINMA about a cyber attack?,hybrid,1.0
+q24,"Who approves the risk tolerance for operational risk, and how often?",bm25,1.0
+q24,"Who approves the risk tolerance for operational risk, and how often?",dense,1.0
+q24,"Who approves the risk tolerance for operational risk, and how often?",hybrid,1.0
+q25,What is the tolerance for disruption?,bm25,1.0
+q25,What is the tolerance for disruption?,dense,1.0
+q25,What is the tolerance for disruption?,hybrid,1.0
+q26,How often must the most important business continuity measures be tested?,bm25,2.0
+q26,How often must the most important business continuity measures be tested?,dense,1.0
+q26,How often must the most important business continuity measures be tested?,hybrid,1.0
+q27,What must a bank do if critical data can be accessed from abroad?,bm25,1.0
+q27,What must a bank do if critical data can be accessed from abroad?,dense,1.0
+q27,What must a bank do if critical data can be accessed from abroad?,hybrid,1.0
+q28,Who may carry out penetration tests and vulnerability assessments?,bm25,1.0
+q28,Who may carry out penetration tests and vulnerability assessments?,dense,1.0
+q28,Who may carry out penetration tests and vulnerability assessments?,hybrid,1.0
+q29,Does Switzerland have a law specifically about AI?,bm25,1.0
+q29,Does Switzerland have a law specifically about AI?,dense,1.0
+q29,Does Switzerland have a law specifically about AI?,hybrid,1.0
+q30,What does FINMA expect an AI governance framework to include?,bm25,2.0
+q30,What does FINMA expect an AI governance framework to include?,dense,1.0
+q30,What does FINMA expect an AI governance framework to include?,hybrid,1.0
+q31,Why can historical training data be a problem for AI applications?,bm25,1.0
+q31,Why can historical training data be a problem for AI applications?,dense,1.0
+q31,Why can historical training data be a problem for AI applications?,hybrid,1.0
+q32,What should the documentation of a material AI application cover?,bm25,4.0
+q32,What should the documentation of a material AI application cover?,dense,1.0
+q32,What should the documentation of a material AI application cover?,hybrid,1.0
+q33,What problem did FINMA see with independent review of AI models?,bm25,1.0
+q33,What problem did FINMA see with independent review of AI models?,dense,1.0
+q33,What problem did FINMA see with independent review of AI models?,hybrid,1.0

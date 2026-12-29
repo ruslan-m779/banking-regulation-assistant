@@ -1,0 +1,22 @@
+[
+  {
+    "id": "bcbs-market-risk",
+    "title": "Basel Committee: Minimum capital requirements for market risk (2019)",
+    "url": "https://www.bis.org/publications/201901-standards-minimum-capital-requirements-market-risk.pdf"
+  },
+  {
+    "id": "bcbs-lcr",
+    "title": "Basel Committee: Liquidity Coverage Ratio (2013)",
+    "url": "https://www.bis.org/publications/201301-standards-basel-iii-liquidity-coverage-ratio-and-liquidity-risk-monitoring-tools.pdf"
+  },
+  {
+    "id": "finma-oprisk",
+    "title": "FINMA Circular 2023/1: Operational risks and resilience, banks",
+    "url": "https://www.finma.ch/en/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2023-01-20221207.pdf?sc_lang=en&hash=1529FC7CCFD70F24BCC75C4D1B033ECF"
+  },
+  {
+    "id": "finma-ai",
+    "title": "FINMA Guidance 08/2024: Governance and risk management when using AI",
+    "url": "https://www.finma.ch/en/~/media/finma/dokumente/dokumentencenter/myfinma/4dokumentation/finma-aufsichtsmitteilungen/20241218-finma-aufsichtsmitteilung-08-2024.pdf?sc_lang=en&hash=AA85AC0A19240FFFA14E4692BF385651"
+  }
+]
